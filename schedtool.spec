@@ -7,6 +7,7 @@ Group:		System/Kernel and hardware
 Url:		https://freequaos.host.sk/schedtool/
 Source0:	http://freequaos.host.sk/schedtool/%name-%version.tar.bz2
 
+BuildRequires:	make
 %description
 schedtool can set all scheduling parameters Linux is capable of or dis-
 play information for given processes.
