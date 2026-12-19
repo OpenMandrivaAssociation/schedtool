@@ -1,10 +1,10 @@
 Name:		schedtool
 Version:	1.3.0
-Release:	7
+Release:	8
 Summary:	Tool for setting and querying scheduling parameters
 License:	GPLv2
 Group:		System/Kernel and hardware
-Url:		https://freequaos.host.sk/schedtool/
+Url:		https://github.com/freequaos/schedtool
 Source0:	http://freequaos.host.sk/schedtool/%name-%version.tar.bz2
 
 BuildRequires:	make
